@@ -160,6 +160,4 @@ MarginScope is intended for transparent scenario exploration and preliminary ana
 - **Desktop launchers:** `electron/dev.cjs`, `electron/launch.cjs`, and `electron/main.cjs`
 - **Figures:** `docs/screenshots/` (selected from the source images retained under `photos/`)
 
-## License and attribution
 
-No license file or publication DOI is currently included in this repository. Add the authorship, institutional affiliations, software license, and persistent archive identifier before submitting or redistributing the project as a citable research software release.
