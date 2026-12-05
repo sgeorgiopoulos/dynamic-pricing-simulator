@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0F172A" />
+  <rect x="44" y="44" width="424" height="424" rx="72" stroke="#1E293B" stroke-width="6" />
+  <!-- Economic bar columns -->
+  <rect x="116" y="292" width="44" height="104" rx="10" fill="#334155" />
+  <rect x="188" y="244" width="44" height="152" rx="10" fill="#475569" />
+  <rect x="260" y="196" width="44" height="200" rx="10" fill="#2563EB" />
+  <rect x="332" y="148" width="44" height="248" rx="10" fill="#16A34A" />
+  <!-- Rising optimization curve -->
+  <path
+    d="M116 250 C176 236, 224 196, 282 154 C318 128, 352 116, 386 112"
+    stroke="#F8FAFC"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+  <circle cx="386" cy="112" r="18" fill="#F59E0B" stroke="#0F172A" stroke-width="6" />
+</svg>
